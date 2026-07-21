@@ -1,141 +1,234 @@
-## Hi there, I'm Yashesh 👋
+<!-- Banner -->
+<p align="center">
+  <img src="YOUR_BANNER_URL" alt="Banner" width="100%">
+</p>
 
-I'm a passionate developer and AI enthusiast focused on building innovative solutions at the intersection of **computer vision**, **machine learning** and **embedded systems**.
+<h1 align="center">Hey, I'm Yashesh Patel 👋</h1>
 
-### 🚀 About Me
-- Deeply interested in AI-powered medical imaging, robotics, and edge computing
-- Experienced with BeagleBone Blue, robotic arms, and real-time object identification
-- Skilled in Python, TensorFlow, PyTorch, and working with advanced deep learning models like SAM2
-- Currently exploring GenAI, LangGraph, and function calling with Gemini API
-- I enjoy solving real-world problems through AI and automation
-- Working on projects like AI-powered plant disease detection, smart attendance systems, and medical tumor segmentation
-  
-# Projects Timeline
+<h3 align="center">
+AI Engineer • Computer Vision • Medical AI • Intelligent Robotics
+</h3>
 
-## 🟢 Ongoing
+<p align="center">
+Building intelligent systems that combine <b>AI</b>, <b>Computer Vision</b>, <b>Generative AI</b>, and <b>Robotics</b> to solve real-world problems.
+</p>
 
-### Smart Attendance System
+<p align="center">
+<a href="https://www.linkedin.com/in/yashesh-patel-918014280">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-An edge-based, privacy-focused facial recognition system with:
+<a href="https://medium.com/@patelyashesh26">
+<img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
 
-* Real-time attendance logging
-* Hybrid validation and energy-efficient design
-* Session history, downloadable reports, and UI enhancements
-  
-  **Tech:** OpenCV · FaceNet · SQLite · Flask
-
-### Kidney & Tumor Segmentation from 3D CT Scans using SAM‑2
-
-Fine-tuned Meta’s Segment Anything Model v2 (SAM‑2) on the KiTS23 dataset to perform accurate slice-level segmentation of kidneys and tumors from 3D abdominal CT scans.
-
-* Achieved 96.05% validation IoU
-* Preparing research paper for IEEE submission
-  
-  **Tech:** PyTorch · SimpleITK · Google Colab · Kaggle · Mango
-
-### MIAI – Medical Imaging AI Assistant
-
-GenAI-powered assistant built using LangGraph + Gemini API
-
-* Provides clinical insights from segmented medical scans
-  
-  **Tech:** LangGraph · Gemini API · RAG · Function Calling
+<a href="mailto:patelyashesh26@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
 
 ---
 
-## ✅ Completed
+# About Me
 
-### BudBloom
-
-AI-powered plant disease detection platform
-
-* Trained model deployed via Flask web API
-* Detects disease, cause, and suggests remedies
-  **Tech:** CNN · Flask · Python · TensorFlow
-
-### Gen AI Capstone Project
-
-Google-backed project focused on GenAI and medical imaging
-
-* Developed tumor diagnosis + treatment assistant
-* Embedded retrieval, search grounding, and function calling
-  
-  **Tech:** Gemini API · LangGraph · Google Search Grounding · RAG
-
-### Color-Based Robotic Arm Project
-
-Automated pick-and-place system using color detection
-
-* BeagleBone Blue + 4-axis robotic arm
-* Servo control via I2C and Robotics Cape library
-  
-  **Tech:** BeagleBone Blue · OpenCV · I2C · Python · Robotics Cape
-
-### Rail Inspection Suite
-
-Includes three industrial AI modules:
-
-* **Damaged Parts Detection System**
-* **Volume Calculation System**
-* **Wagon Number Identification System**
-
-  **Tech:** OpenCV · Deep Learning · Computer Vision
-
-
-
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashesh-patel-918014280) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@patelyashesh26) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:patelyashesh26@gmail.com) 
-
-# Tech Stack:
-
-### AI / ML / DL
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/Numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%230077B5.svg?style=for-the-badge&logo=matplotlib&logoColor=white)
-![SimpleITK](https://img.shields.io/badge/SimpleITK-blue.svg?style=for-the-badge)
-
-### GenAI / LLMs / RAG
-![LangChain](https://img.shields.io/badge/LangChain-%23000000.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2Zy...&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-%230088cc.svg?style=for-the-badge)
-
-### Scientific & Visualization
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-5A6ACF?style=for-the-badge)
-
-### Programming & Scripting
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-
-### Tools / Platforms / DevOps
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-### Robotics & Hardware
-![BeagleBone](https://img.shields.io/badge/BeagleBone%20Blue-000000?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![I2C](https://img.shields.io/badge/I2C-009688?style=for-the-badge)
-![PWM](https://img.shields.io/badge/PWM-673AB7?style=for-the-badge)
-![VNC](https://img.shields.io/badge/VNC-2196F3?style=for-the-badge)
-
-### Mobile / Deployment
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Edge AI](https://img.shields.io/badge/Edge%20AI-4CAF50?style=for-the-badge)
-
-
-# GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=yashesh-patel&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=yashesh-patel&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yashesh-patel&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🧠 Building AI systems for healthcare, robotics, and automation
+- 🩺 Working on Medical Imaging AI using foundation models
+- 🤖 Passionate about Computer Vision, Edge AI and Intelligent Robotics
+- 📄 Preparing an IEEE research paper on kidney & tumor segmentation
+- 🚀 e-Yantra Summer Intern @ IIT Bombay
+- 🌱 Always learning and building impactful AI products
 
 ---
-[![](https://visitcount.itsvg.in/api?id=yashesh-patel&icon=0&color=0)](https://visitcount.itsvg.in)
+
+# Currently Working On
+
+### 🩺 Kidney & Tumor Segmentation using SAM-2
+
+Fine-tuning Meta's Segment Anything Model 2 on the KiTS23 dataset for accurate kidney and tumor segmentation from 3D CT scans.
+
+**Highlights**
+
+- 96.05% Validation IoU
+- Slice-wise medical image segmentation
+- IEEE paper under preparation
+
+**Tech**
+
+`PyTorch` `SAM-2` `SimpleITK` `Google Colab` `Kaggle`
+
+---
+
+### 🤖 MIAI — Medical Imaging AI Assistant
+
+A GenAI-powered clinical assistant combining segmentation, retrieval, and reasoning to provide grounded medical insights.
+
+**Features**
+
+- Medical image understanding
+- RAG Pipeline
+- Gemini Function Calling
+- LangGraph Agents
+
+**Tech**
+
+`LangGraph` `Gemini API` `RAG` `Function Calling`
+
+---
+
+### 👤 Smart Attendance System
+
+Privacy-first facial recognition attendance system running on edge devices.
+
+**Features**
+
+- Face Recognition
+- Session History
+- Offline Attendance
+- Downloadable Reports
+- Lightweight Dashboard
+
+**Tech**
+
+`OpenCV` `FaceNet` `Flask` `SQLite`
+
+---
+
+# Featured Projects
+
+## 🌿 BudBloom
+
+AI-powered plant disease diagnosis platform capable of identifying diseases and recommending treatments.
+
+**Tech**
+
+`TensorFlow` `CNN` `Flask`
+
+---
+
+## 🤖 Color-Based Robotic Arm
+
+Autonomous pick-and-place robotic arm built using BeagleBone Blue and Computer Vision.
+
+**Highlights**
+
+- Real-time object detection
+- Color identification
+- Servo motor control
+- Embedded Linux
+
+**Tech**
+
+`BeagleBone Blue` `OpenCV` `Python` `I2C`
+
+---
+
+## 🚆 Rail Inspection Suite
+
+Industrial Computer Vision toolkit consisting of
+
+- Damaged Parts Detection
+- Wagon Number Recognition
+- Volume Estimation
+
+Built for automated railway inspection workflows.
+
+---
+
+# Experience
+
+## 🚀 e-Yantra Summer Internship Program (eYSIP)
+
+**Indian Institute of Technology Bombay**
+
+Worked on simulation-driven robotics education using Webots.
+
+Designed and developed
+
+- Autonomous rescue missions
+- Robot controllers
+- Computer vision tasks
+- Automated evaluation systems
+- Robotics learning modules for school students
+
+---
+
+# Research
+
+## Kidney & Tumor Segmentation using SAM-2
+
+Developing foundation-model-based medical image segmentation with a focus on improving robustness and accuracy for clinical applications.
+
+**Status**
+
+📄 IEEE Manuscript in Preparation
+
+---
+
+# Technical Skills
+
+### Languages
+
+`Python` • `C` • `Bash`
+
+### AI & Computer Vision
+
+`PyTorch`
+`TensorFlow`
+`OpenCV`
+`Scikit-Learn`
+`NumPy`
+`Pandas`
+
+### Generative AI
+
+`LangGraph`
+`Gemini API`
+`RAG`
+`Function Calling`
+
+### Robotics & Edge AI
+
+`BeagleBone Blue`
+`Webots`
+`Embedded Linux`
+`Edge AI`
+
+### Tools
+
+`Git`
+`GitHub`
+`Google Colab`
+`Kaggle`
+`Jupyter Notebook`
+
+---
+
+# Currently Exploring
+
+- Vision Language Models (VLMs)
+- Medical Foundation Models
+- Embodied AI
+- Multi-Agent AI Systems
+- Edge AI Deployment
+
+---
+
+# GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yashesh-patel&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<br>
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=yashesh-patel&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+<p align="center">
+
+### *"Building AI that can see, reason, and interact with the real world."*
+
+</p>
